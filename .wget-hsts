@@ -1,0 +1,6 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+pkg.jenkins.io	0	0	1757317762	300
+github.com	0	1	1757409488	31536000
+codeload.github.com	0	0	1757409488	31536000
